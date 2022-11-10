@@ -6,7 +6,7 @@
 /*   By: mmaqbour <mmaqbour@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/11/08 13:00:00 by mmaqbour          #+#    #+#             */
-/*   Updated: 2022/11/10 09:50:00 by mmaqbour         ###   ########.fr       */
+/*   Updated: 2022/11/10 11:40:00 by mmaqbour         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,4 +77,17 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	}
 	s1ands2[i + j] = '\0';
 	return (s1ands2);
+}
+
+char	*ft_strchr(const char *str, int c)
+{
+	while (*str)
+	{
+		if (*str == (unsigned char)c)
+			return ((char *)str);
+		str++;
+	}
+	if ((unsigned char)c == '\0')
+		return ((char *)str);
+	return (0);
 }

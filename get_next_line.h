@@ -6,7 +6,7 @@
 /*   By: mmaqbour <mmaqbour@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/11/08 09:42:00 by mmaqbour          #+#    #+#             */
-/*   Updated: 2022/11/08 09:42:00 by mmaqbour         ###   ########.fr       */
+/*   Updated: 2022/11/10 11:40:00 by mmaqbour         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,16 @@
 # include <stdlib.h>
 # include <unistd.h>
 
+/* get_next_line.c */
 char	*get_next_line(int fd);
+
+/* get_next_line_utils.c */
+char	*ft_strjoin(char const *s1, char const *s2);
+char	*ft_strchr(const char *str, int c);
+
+void	ft_bzero(void *s, size_t n);
+void	*ft_calloc(size_t nmemb, size_t size);
+
+size_t	ft_strlen(const char *str);
 
 #endif
